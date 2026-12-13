@@ -1,7 +1,9 @@
 diff --git a/src/panfrost/vulkan/panvk_vX_physical_device.c b/src/panfrost/vulkan/panvk_vX_physical_device.c
+index 4825eca..405f119 100644
 --- a/src/panfrost/vulkan/panvk_vX_physical_device.c
 +++ b/src/panfrost/vulkan/panvk_vX_physical_device.c
-@@ -1568,8 +1568,8 @@
+@@ -1332,9 +1332,9 @@ panvk_per_arch(get_physical_device_properties)(
+    STATIC_ASSERT(sizeof(instance->driver_build_sha) >= VK_UUID_SIZE);
     memcpy(properties->driverUUID, instance->driver_build_sha, VK_UUID_SIZE);
  
 -   snprintf(properties->driverName, VK_MAX_DRIVER_NAME_SIZE, "panvk");

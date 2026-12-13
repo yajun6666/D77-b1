@@ -12,9 +12,9 @@ The tested implementation is the upstream `faux123/panvk-faux123-driver-rp4pro` 
 - Upstream release library SHA-256: `31fdc15e5a8becd21e813bcd363eec4fcb50efc7f9df957149b696e72a6b15ba`
 - Original package SHA-256: `8f22191c20683d75e83bcd975a9263e1d24467a8ae8cc29df7d6b946ef425f1b`
 
-The GameHub import package uses the display name `rutabaga`. Its metadata is in [`meta.json`](meta.json). The repository now also contains a PanVK source patch in [`patches/`](patches/README.md) that sets the Vulkan driver properties name and information prefix to `rutabaga`. The library in the installed v2.0.0 package remains byte-for-byte unchanged from upstream.
+The GameHub import package uses the display name `rutabaga`. Its metadata is in [`meta.json`](meta.json). The complete self-adaptation source workspace is linked through two Git submodules: `source/panvk-kbase` contains the Android kbase/JM patch stack and the MT6893/G77 profile, while `source/mesa` contains the full Mesa source pinned to `5a07217f034b3e50d8c7c7794f97a2df1742613b`. The source patch in [`patches/`](patches/README.md) records the Vulkan driver identity change.
 
-The upstream repository currently publishes the driver package and build notes, but not the 398-patch source series named in those notes. The committed branding patch is source code for the property change, but it is not a complete, reproducible source tree for the released library.
+The exact 398-patch faux123 series is not published, and its maintainer's issue asking for the full source remains open. D77-b1 now carries a separate, complete Mesa PanVK-kbase source base and its pinned patch stack for independent MT6893 adaptation. This source branch is not the source of the installed faux123 v2.0.0 binary and still requires its own Android build and device validation.
 
 ## Device test
 

@@ -1,0 +1,7 @@
+[submodule "source/panvk-kbase"]
+	path = source/panvk-kbase
+	url = https://github.com/yajun6666/D77-b1-source.git
+	branch = D77-b1
+[submodule "source/mesa"]
+	path = source/mesa
+	url = https://github.com/yajun6666/mesa.git
