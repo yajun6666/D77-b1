@@ -12,9 +12,9 @@ The tested implementation is the upstream `faux123/panvk-faux123-driver-rp4pro` 
 - Upstream release library SHA-256: `31fdc15e5a8becd21e813bcd363eec4fcb50efc7f9df957149b696e72a6b15ba`
 - Original package SHA-256: `8f22191c20683d75e83bcd975a9263e1d24467a8ae8cc29df7d6b946ef425f1b`
 
-The GameHub import package uses the display name `rutabaga`. Its metadata is in [`meta.json`](meta.json). The library bytes and all other driver contents are unchanged from the upstream package.
+The GameHub import package uses the display name `rutabaga`. Its metadata is in [`meta.json`](meta.json). The repository now also contains a PanVK source patch in [`patches/`](patches/README.md) that sets the Vulkan driver properties name and information prefix to `rutabaga`. The library in the installed v2.0.0 package remains byte-for-byte unchanged from upstream.
 
-The upstream repository currently publishes the driver package and build notes, but not the 398-patch source series named in those notes. This repository therefore contains no locally modified PanVK source and cannot provide a reproducible source tree for the released library. The name change is package metadata only.
+The upstream repository currently publishes the driver package and build notes, but not the 398-patch source series named in those notes. The committed branding patch is source code for the property change, but it is not a complete, reproducible source tree for the released library.
 
 ## Device test
 
