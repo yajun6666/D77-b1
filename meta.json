@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "rutabaga",
+  "description": "vivo S17t (MT6893 Mali-G77) test package based on upstream faux123 PanVK universal v2.0.0. Experimental, not conformant.",
+  "author": "yajun6666; upstream implementation by faux123 and Mesa contributors",
+  "packageVersion": "v2.0.0",
+  "vendor": "Mesa",
+  "driverVersion": "26.3.0-devel",
+  "minApi": 29,
+  "libraryName": "libvulkan_panfrost.so"
+}
