@@ -14,13 +14,16 @@ The tested implementation is the upstream `faux123/panvk-faux123-driver-rp4pro` 
 
 The GameHub import package uses the display name `rutabaga`. Its metadata is in [`meta.json`](meta.json). The library bytes and all other driver contents are unchanged from the upstream package.
 
+The upstream repository currently publishes the driver package and build notes, but not the 398-patch source series named in those notes. This repository therefore contains no locally modified PanVK source and cannot provide a reproducible source tree for the released library. The name change is package metadata only.
+
 ## Device test
 
 - Device: vivo S17t / V2282A, Dimensity 8050 / MT6893, Mali-G77 MC9.
 - Kernel interface observed: `mali_kbase` JM, uAPI 11.31 during driver load.
 - Host: GameHub beta 7.0.0, Steam client, DXVK 2.3.1-async.
 - Confirmed: Neon Abyss 2 reached its interactive title/menu screen. PanVK identified GPU ID `0x90800011`, architecture v9, model Mali-G77. The in-game overlay reported PanVK faux123 v2.0.0 and approximately 55 FPS at the observed menu.
-- Not established: sustained gameplay, performance comparison, Vulkan conformance, and compatibility with every game.
-- Other game attempts during this session did not establish a rutabaga result. Hollow Knight: Silksong stopped at Steam's controller requirement. Dave the Diver was launched with GameHub's system driver selected.
+- Confirmed: Dave the Diver reached its title menu with the overlay reporting DXVK 2.3.1-async over PanVK faux123 v2.0.0 on Mali-G77. PanVK submission logs continued for at least 20 seconds at approximately 49–57 FPS. The menu remained visible, so this is menu rendering validation and not an in-level gameplay result.
+- Not established: sustained in-level gameplay, performance comparison, Vulkan conformance, and compatibility with every game.
+- Hollow Knight: Silksong was attempted but did not pass Steam's controller requirement, so no rutabaga rendering result was established.
 
 Use this record as a device-specific test report, not a claim of upstream support or a complete driver port. Mesa is MIT licensed. The kbase interface headers have their own licensing terms. Preserve the upstream notices when redistributing source or binaries.
