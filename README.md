@@ -1,6 +1,6 @@
 # D8000-b1 universal Android build
 
-The experimental d8000-universal profile supports a scoped Neon Abyss workaround for DXVK 2.7.1 async. The game reached the menu on MT6878, MT6893 and MT6899. MT6893 loading can be slow. See the [build instructions and test limits](https://github.com/yajun6666/D77-b1-source/blob/e3d814bea6e2c965383d6c85a3b8512df64835d5/docs/D8000-universal.md). The Mesa submodule stays at 5a07217f. The package metadata and report below describe the earlier D77 build.
+The experimental d8000-universal profile adds per-game MT6878 Wine compatibility with DXVK 2.7.1 async. Enable `PANVK_MT6878_WINE_WSI=1` in affected game containers. Neon Abyss keeps its automatic workaround on MT6878, MT6893 and MT6899. See the [build instructions and test limits](https://github.com/yajun6666/D77-b1-source/blob/83f1d30e762d0bc047b4f1c887168800d5990437/docs/D8000-universal.md). The Mesa submodule stays at 5a07217f. The package metadata and report below describe the earlier D77 build.
 
 # D77-b1
 
