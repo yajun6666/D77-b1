@@ -1,3 +1,7 @@
+# D8000-b1 universal Android build
+
+See the [build instructions and device results](https://github.com/yajun6666/D77-b1-source/blob/6299d0f7e90773155b17721dfc809cf0c1d17293/docs/D8000-universal.md) for the experimental d8000-universal profile. The Mesa submodule remains pinned to 5a07217f. MT6878 and MT6899 reached the Neon Abyss menu. MT6893 passed offscreen tests and still has game startup issues. The package metadata and report below describe the earlier D77 build.
+
 # D77-b1
 
 Device validation record and GameHub package metadata for using the upstream Mesa PanVK universal driver on the vivo S17t (V2282A, MediaTek MT6893 / Dimensity 8050, Mali-G77 MC9).
